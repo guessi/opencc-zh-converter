@@ -4,11 +4,8 @@ set -euo pipefail
 DIST_DIR="dist"
 mkdir -p "$DIST_DIR"
 
-echo "==> Cleaning node_modules ..."
-rm -rf node_modules
-
 echo "==> Installing dependencies ..."
-npm install
+npm ci
 
 echo "==> Packaging ..."
 npx @vscode/vsce package --out "$DIST_DIR/"
