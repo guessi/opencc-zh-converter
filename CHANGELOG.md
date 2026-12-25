@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.8] - 2026-12-25
+
+### Changed
+
+- Support Restricted Mode, so conversion commands work in untrusted workspaces
+- Add Chinese keywords for Marketplace search
+- Exclude `.github/` from the `.vsix`
+- Update dev dependencies (cross-spawn 7.1.2, security fix)
+
 ## [1.0.7] - 2026-12-24
 
 ### Changed
@@ -70,7 +79,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Exclude incorrect TWPhrasesRev mapping "核心→內核" — "核心" (core) is not "內核" (kernel)
 
-[unreleased]: https://github.com/guessi/opencc-zh-converter/compare/v1.0.7...HEAD
+[unreleased]: https://github.com/guessi/opencc-zh-converter/compare/v1.0.8...HEAD
+[1.0.8]: https://github.com/guessi/opencc-zh-converter/releases/tag/v1.0.8
 [1.0.7]: https://github.com/guessi/opencc-zh-converter/releases/tag/v1.0.7
 [1.0.6]: https://github.com/guessi/opencc-zh-converter/releases/tag/v1.0.6
 [1.0.5]: https://github.com/guessi/opencc-zh-converter/releases/tag/v1.0.5
